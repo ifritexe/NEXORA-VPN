@@ -18,12 +18,32 @@
 </p>
 
 <p align="center">
-  <a href="#türkçe">Türkçe</a> · <a href="#english">English</a> · <a href="https://github.com/ifritexe/NEXORA-VPN/releases/tag/v2.2">v2.2</a> · <a href="./SHA256SUMS">SHA-256</a>
+  <a href="#türkçe">Türkçe</a> · <a href="#english">English</a> · <a href="https://github.com/ifritexe/NEXORA-VPN/releases/tag/v2.2">v2.2</a> · <a href="./SUPPORT.md">Yardım / Help</a> · <a href="https://github.com/ifritexe/NEXORA-VPN/issues/new?title=%5Bv2.2%5D+&amp;body=L%C3%BCtfen+IP+adresi%2C+hesap+bilgisi+veya+ham+g%C3%BCnl%C3%BCk+payla%C5%9Fma.+%2F+Omit+IP+addresses%2C+account+details+and+raw+logs.%0A%0AWindows+s%C3%BCr%C3%BCm%C3%BC+%2F+Windows+version%0A%0AAd%C4%B1mlar+%2F+Steps+to+reproduce%0A%0ABeklenen+%2F+Expected%0A%0ASonu%C3%A7+ve+hata+kodu+%2F+Result+and+error+code%0A">Hata bildir / Report a bug</a>
 </p>
 
 > **Deneme sürümü / Pre-release** — Windows 10/11 x64  
 > EXE imzasızdır. 2.2 sürümü Windows üzerinde canlı bağlantıyla test edilmedi.  
 > The EXE is unsigned. Version 2.2 has not been tested with a live connection on Windows.
+
+<details>
+<summary><strong>İndirmeyi doğrula / Verify your download · SHA-256</strong></summary>
+
+İndirdiğin dosyanın klasöründe PowerShell aç. Dosyanın adına göre bir komut seç.  
+Open PowerShell in the download folder and run the command for your file.
+
+```powershell
+(Get-FileHash -Algorithm SHA256 .\NEXORA-VPN-2.2.exe).Hash
+```
+
+```powershell
+(Get-FileHash -Algorithm SHA256 .\NEXORA-VPN-22.zip).Hash
+```
+
+Sonucu [SHA256SUMS](./SHA256SUMS) içindeki aynı dosyanın 64 karakterlik değeriyle karşılaştır. Büyük ve küçük harf farkını yok say. Eşleşmiyorsa dosyayı çalıştırma.
+
+Compare all 64 characters with the matching entry in [SHA256SUMS](./SHA256SUMS), ignoring letter case. If they differ, do not run the file.
+
+</details>
 
 ## Türkçe
 
